@@ -1,0 +1,11 @@
+# Ignore virtual environments
+.venvs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Ignore temporary screenshots
+/tmp/*.png
